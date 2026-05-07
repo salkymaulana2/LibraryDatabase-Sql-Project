@@ -1,52 +1,37 @@
-Library Management System (SI Perpustakaan)
-This repository contains the implementation of a Database Management System for a Library, designed to streamline book management, member registration, and lending processes.
+# Mental Disorder Classification using Machine Learning
 
-🚀 Project Overview
-This project focuses on designing and implementing a robust relational database for a university library. It covers the entire development lifecycle, from business rule analysis and Entity Relationship Diagram (ERD) design to SQL implementation.
+This repository contains the implementation of a machine learning project for classifying mental health disorders based on textual data.
 
-Key Features:
+## 🚀 Research Overview
 
-Automated Fine Calculation: System automatically calculates late returns at a rate of Rp 25,000 per day.
+This study focuses on building a classification model to identify different types of mental disorders from text data. The project explores text preprocessing, feature extraction, and model training to improve classification performance.
 
-User Roles: Distinct functionalities for Librarians (admin) and Students (borrowers).
+Dataset:
+- Mental health text dataset (CSV)
+- Contains labeled data representing different mental disorder categories
 
-Data Integrity: Structured to ensure accurate tracking of book collections, member information, and transaction history.
+Main findings:
+- Text preprocessing significantly impacts model performance
+- Machine learning models can effectively classify mental health-related text
+- Proper feature engineering improves classification accuracy
 
-Scalability: Designed using normalized tables to handle growing library data efficiently.
+## 📂 Repository Contents
 
-Main Components:
+- Dataset file (MentalDisorder.csv)
+- Jupyter Notebook for preprocessing and training
+- Alternative notebook (non-PySpark version)
+- Model experimentation and evaluation
 
-Entity Relationship Diagram (ERD) with optimized relations.
+## ⚙️ Technologies
 
-Relational database schema with primary and foreign keys.
+- Python
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
-Stored procedures/queries for managing library operations.
+## 👨‍💻 Author
 
-📂 Repository Contents
-Database Schema: SQL scripts for table creation and data seeding.
-
-Documentation: Detailed final report (PDF) covering system architecture and ERD.
-
-ERD Diagrams: Visual representation of the database structure and entity relationships.
-
-Query Logs: Examples of CRUD operations and complex joins used in the system.
-
-⚙️ Technologies
-SQL / MySQL: Core Database Management System.
-
-PowerDesigner / Draw.io: For ERD and conceptual data modeling.
-
-Microsoft Word: For technical documentation and reporting.
-
-👨‍💻 Authors
-Team PBD 805 - Universitas Amikom Yogyakarta
-
-A. Salky Maulana (22.11.5321)
-
-Vita Suci Hidayah
-
-Yasmin Kartika Iswari
-
-Aisyah
-
-Sukma Apri Ananda Putra
+Salky Maulana  
+Informatics Graduate — Universitas Amikom Yogyakarta
