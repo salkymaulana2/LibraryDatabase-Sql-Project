@@ -1,37 +1,36 @@
-# Mental Disorder Classification using Machine Learning
+# SI Perpustakaan - Database Management System
 
-This repository contains the implementation of a machine learning project for classifying mental health disorders based on textual data.
+This repository contains the implementation of a comprehensive library information system database designed to manage collections, members, and transactions efficiently.
 
-## 🚀 Research Overview
+🚀 Project Overview
 
-This study focuses on building a classification model to identify different types of mental disorders from text data. The project explores text preprocessing, feature extraction, and model training to improve classification performance.
+This project focuses on building a robust relational database schema to integrate various library operational units. It covers the entire development lifecycle from business rules analysis and ERD design to the implementation of advanced database features like triggers and stored procedures.
 
-Dataset:
-- Mental health text dataset (CSV)
-- Contains labeled data representing different mental disorder categories
+**Key Components:**
+* **Database Schema:** Structured tables for Students (Mahasiswa), Admins, Books, and Loan Transactions.
+* **Automated Logic:** Implementation of automatic fine calculation (Rp 25.000/day) using generated columns.
+* **Data Integrity:** Constraints and triggers to ensure valid loan periods (14 days) and stock management.
 
-Main findings:
-- Text preprocessing significantly impacts model performance
-- Machine learning models can effectively classify mental health-related text
-- Proper feature engineering improves classification accuracy
+**Main findings:**
+* Normalization and proper ERD design significantly reduce data redundancy.
+* Stored Procedures and Triggers improve operational efficiency by automating repetitive tasks.
+* Integrated View systems provide quick access to complex reports like "Most Popular Books."
 
-## 📂 Repository Contents
+📂 Repository Contents
 
-- Dataset file (MentalDisorder.csv)
-- Jupyter Notebook for preprocessing and training
-- Alternative notebook (non-PySpark version)
-- Model experimentation and evaluation
+* `database_schema.sql`: Full DDL script for table creation and relationships.
+* `stored_procedures_functions.sql`: Implementation of business logic (Fine calculation, loan processing).
+* `dml_queries_reports.sql`: Collection of queries for data analysis and reporting.
+* `Project_Report.pdf`: Detailed documentation of the system design and business rules.
 
-## ⚙️ Technologies
+⚙️ Technologies
 
-- Python
-- Scikit-learn
-- Pandas
-- NumPy
-- Matplotlib
-- Jupyter Notebook
+* MySQL / MariaDB
+* Relational Database Management System (RDBMS)
+* SQL (DDL, DML, DCL)
+* Database Design (ERD & Normalization)
 
-## 👨‍💻 Author
+👨‍💻 Author
 
-Salky Maulana  
+**Salky Maulana**
 Informatics Graduate — Universitas Amikom Yogyakarta
