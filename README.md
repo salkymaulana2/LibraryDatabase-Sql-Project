@@ -16,7 +16,7 @@ This project designs and implements a full relational database for a university 
 LibraryDatabase-Sql-Project/
 │
 ├── Library-DatabaseProject.sql    # Full schema, data, procedures, triggers, and views
-├── Untitled Diagram.drawio.png    # ERD diagram
+├── Diagrams.png    # ERD diagram
 └── README.md
 ```
 
